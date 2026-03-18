@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Q4 Practice 2</title>
+</head>
+<body>
+    <h1>Switch Statements</h1>
+
+    <button class="btn btn-info" onclick="teamRank()">Rank</button>
+
+    <script>
+        function teamRank(){
+            var rank = "First";
+
+            var message = "";
+
+            switch(true){
+                case(rank === "First"):
+                message = "Champs!"
+                break;
+                 case(rank === "Second"):
+                message = "Awee second! Almost there!"
+                break;
+                 case(rank === "Third"):
+                message = "Awee third!"
+                break;
+                 case(rank === "Fourth"):
+                message = "Aweeeee fourth! Sucks to be you..."
+                break;
+                default:
+                    message = "Rank not found."
+            }
+            alert(message);
+        }
+        let team = "Green";
+
+        switch(team){
+            case "Green":
+            alert("Go Green Hornets!!!!");
+            break;
+
+            case "Blue":
+                alert("OKay Blue Bears.");
+                break;
+
+                case "Yellow":
+                alert("Yellow Tigers is fine.");
+                break;
+
+                case "Red":
+                break;
+                alert("Red Bulldogs okay.")
+                default:
+                    alert("No team lol...")
+
+        }
+    </script>
+</body>
+</html>
