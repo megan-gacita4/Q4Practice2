@@ -18,20 +18,20 @@
             var message = "";
 
             switch(true){
-                case(rank === "First"):
-                message = "Champs!"
+                case(rank <= "First"):
+                message = "Champs!";
                 break;
                  case(rank === "Second"):
-                message = "Awee second! Almost there!"
+                message = "Awee second! Almost there!";
                 break;
                  case(rank === "Third"):
-                message = "Awee third!"
+                message = "Awee third!";
                 break;
                  case(rank === "Fourth"):
-                message = "Aweeeee fourth! Sucks to be you..."
+                message = "Aweeeee fourth! Sucks to be you...";
                 break;
                 default:
-                    message = "Rank not found."
+                    message = "Rank not found.";
             }
             alert(message);
         }
